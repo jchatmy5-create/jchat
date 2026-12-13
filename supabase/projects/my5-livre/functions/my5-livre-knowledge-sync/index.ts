@@ -42,8 +42,8 @@ Deno.serve(async (req: Request) => {
 
   const supabaseUrl = Deno.env.get("SUPABASE_URL") ?? "";
   const serviceKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "";
-  const catalogEndpoint = Deno.env.get("MY5_CATALOG_KNOWLEDGE_URL") ?? "";
-  if (!supabaseUrl || !serviceKey || !catalogEndpoint.startsWith("https://")) {
+  const catalogEndpoint = "https://qnqegnvlrgxaiwplgphl.supabase.co/functions/v1/my5-livre-knowledge-export";
+  if (!supabaseUrl || !serviceKey) {
     return json(503, { ok: false, error: "integration_not_configured" });
   }
 
