@@ -24,7 +24,8 @@ Gerar um segredo aleatório de alta entropia (mínimo 32 caracteres) e cadastrar
 
 - Catálogo Mãe: `MY5_LIVRE_KNOWLEDGE_TOKEN`
 - MY5 Livre: `MY5_LIVRE_KNOWLEDGE_TOKEN`
-- MY5 Livre: `MY5_CATALOG_KNOWLEDGE_URL=https://qnqegnvlrgxaiwplgphl.supabase.co/functions/v1/my5-livre-knowledge-export`
+
+O endpoint do Catálogo Mãe está fixado no código do sincronizador; não é necessário cadastrar uma variável de URL.
 
 O runtime de cada Edge Function usa as variáveis nativas `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY` do próprio projeto. Nunca copiar essas chaves entre projetos.
 
